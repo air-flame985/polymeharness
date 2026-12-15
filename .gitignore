@@ -1,0 +1,10 @@
+/.env
+/.venv/
+/var/
+.polyme/
+__pycache__/
+*.py[cod]
+
+# Personal / interview docs
+/docs
+

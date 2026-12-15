@@ -1,0 +1,8 @@
+beautifulsoup4>=4.12,<5
+httpx>=0.27,<1
+Pillow>=10
+pywin32>=306; sys_platform == "win32"
+prompt-toolkit>=3.0,<4
+pydantic-settings>=2.3,<3
+rich>=13.0,<15
+SQLAlchemy>=2.0,<3
